@@ -1,0 +1,40 @@
+# --- feature_extraction/ y xai/ (ver README de cada carpeta) ---
+# torch>=2.2
+torch==2.15.0
+# torchvision>=0.17
+torchvision==0.29.2
+# Pillow>=10.2
+pillow==13.0.0
+# numpy>=1.24
+numpy==2.5.4
+
+# --- análisis/entrenamiento heredado del repo padre (opcional según lo que se use) ---
+# pandas>=2.0
+pandas==3.1.0
+# matplotlib>=3.7
+matplotlib==3.11.2
+# seaborn>=0.12
+seaborn==0.13.2
+# scikit-learn>=1.2
+scikit-learn==1.9.1
+# scipy>=1.13
+scipy==1.18.1
+# ultralytics>=8.2   # YOLOv8, si se retoma detección/tracking
+ultralytics==8.4.194
+# opencv-python>=4.9
+opencv-python==5.0.0.93
+
+
+# --- rag/ (sin fijar: ver rag/README.md "Decisiones de diseño pendientes") ---
+# Elegir motor de orquestación RAG (langchain es el más extendido; llama-index
+# es una alternativa más ligera y especializada en RAG) y vector store (chromadb
+# para desarrollo local sin infraestructura extra; faiss-cpu como alternativa
+# más rápida sin persistencia de metadatos out-of-the-box) antes de fijar versiones.
+# langchain>=0.3
+# chromadb>=0.5
+# sentence-transformers>=3.0   # o un modelo de embeddings biomédico específico
+# pypdf>=4.0                   # parsing de PDFs de documentos técnicos
+
+# --- multimodal/ (sin fijar: depende de si se usa un LLM vía API o open-weight) ---
+# anthropic>=0.40              # si se usa la API de Claude como LLM base
+# transformers>=4.45           # si se usa un modelo open-weight local

@@ -1,0 +1,33 @@
+# Train set
+train: [
+  /Users/javgo/Documents/Uni/MasterDatacom/TFM/Repo/data/archive/VISEM_Tracking_Train_v4/Train/11,
+  /Users/javgo/Documents/Uni/MasterDatacom/TFM/Repo/data/archive/VISEM_Tracking_Train_v4/Train/12,
+  /Users/javgo/Documents/Uni/MasterDatacom/TFM/Repo/data/archive/VISEM_Tracking_Train_v4/Train/13,
+  /Users/javgo/Documents/Uni/MasterDatacom/TFM/Repo/data/archive/VISEM_Tracking_Train_v4/Train/14,
+  /Users/javgo/Documents/Uni/MasterDatacom/TFM/Repo/data/archive/VISEM_Tracking_Train_v4/Train/15,
+  /Users/javgo/Documents/Uni/MasterDatacom/TFM/Repo/data/archive/VISEM_Tracking_Train_v4/Train/19,
+  /Users/javgo/Documents/Uni/MasterDatacom/TFM/Repo/data/archive/VISEM_Tracking_Train_v4/Train/21,
+  /Users/javgo/Documents/Uni/MasterDatacom/TFM/Repo/data/archive/VISEM_Tracking_Train_v4/Train/22,
+  /Users/javgo/Documents/Uni/MasterDatacom/TFM/Repo/data/archive/VISEM_Tracking_Train_v4/Train/23,
+  /Users/javgo/Documents/Uni/MasterDatacom/TFM/Repo/data/archive/VISEM_Tracking_Train_v4/Train/24,
+  /Users/javgo/Documents/Uni/MasterDatacom/TFM/Repo/data/archive/VISEM_Tracking_Train_v4/Train/29,
+  /Users/javgo/Documents/Uni/MasterDatacom/TFM/Repo/data/archive/VISEM_Tracking_Train_v4/Train/30,
+  /Users/javgo/Documents/Uni/MasterDatacom/TFM/Repo/data/archive/VISEM_Tracking_Train_v4/Train/35,
+  /Users/javgo/Documents/Uni/MasterDatacom/TFM/Repo/data/archive/VISEM_Tracking_Train_v4/Train/36,
+  /Users/javgo/Documents/Uni/MasterDatacom/TFM/Repo/data/archive/VISEM_Tracking_Train_v4/Train/38,
+  /Users/javgo/Documents/Uni/MasterDatacom/TFM/Repo/data/archive/VISEM_Tracking_Train_v4/Train/47,
+]
+
+# Validation set
+val: [
+  /Users/javgo/Documents/Uni/MasterDatacom/TFM/Repo/data/archive/VISEM_Tracking_Train_v4/Train/52,
+  /Users/javgo/Documents/Uni/MasterDatacom/TFM/Repo/data/archive/VISEM_Tracking_Train_v4/Train/54,
+  /Users/javgo/Documents/Uni/MasterDatacom/TFM/Repo/data/archive/VISEM_Tracking_Train_v4/Train/60,
+  /Users/javgo/Documents/Uni/MasterDatacom/TFM/Repo/data/archive/VISEM_Tracking_Train_v4/Train/82,
+]
+
+# number of classes
+nc: 3
+
+# class names
+names: [ "sperm", "cluster", "small_or_pinhead"]

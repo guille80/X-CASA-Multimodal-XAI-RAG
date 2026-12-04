@@ -1,0 +1,44 @@
+# Local runtime / secrets
+*.pyc
+.venv/
+venv/
+.vscode/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.secrets/
+.sdd/local/
+
+# Python validation helper
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local evaluation artifacts with sensitive payloads
+evaluations/private/
+
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+.python-version
+
+# Pesos y datos pesados no deben versionarse en git (ver el repositorio del
+# TFM, donde un .pkl de 60MB y pesos de 52MB causaron problemas de sincronización
+# con Overleaf/GitHub). Usar almacenamiento externo y documentar cómo
+# obtenerlos en el README correspondiente.
+*.pt
+*.pth
+*.pkl
+*.mp4
+data/
+corpus/
+vector_store/
+
+# Excepción: los .pkl de resultados en results_3sources/ son pequeños
+# (<200KB, métricas/historiales, no pesos) y sí deben ir en git.
+!feature_extraction/results_3sources/*.pkl
+# Resultados/artefactos generados localmente (no versionar)
+results/
